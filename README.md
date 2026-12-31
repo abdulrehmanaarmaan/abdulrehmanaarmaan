@@ -58,7 +58,7 @@ I'm continuously improving my development skills through practical projects, pro
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Git, GitHub, VS Code, Postman, Vercel, and Netlify" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Git, GitHub, VS Code, Postman, Vercel, Netlify, Zustand" />
 </p>
 
 ## Featured Projects
